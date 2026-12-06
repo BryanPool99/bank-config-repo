@@ -5,6 +5,7 @@ spring:
   data:
     mongodb:
       uri: ${MONGODB_ACCOUNT_URI:mongodb://localhost:27017/db_accounts}
+      auto-index-creation: true
 
 services:
   customer:
