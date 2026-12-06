@@ -1,0 +1,11 @@
+server:
+  port: ${CREDIT_SERVER_PORT:8083}
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_CREDIT_URI:mongodb://localhost:27017/db_credits}
+
+services:
+  customer:
+    url: ${CUSTOMER_SERVICE_URL:http://localhost:8081/api/v1/customers}
