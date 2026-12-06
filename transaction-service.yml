@@ -2,8 +2,6 @@ server:
   port: ${TRANSACTION_SERVER_PORT:8084}
 
 spring:
-  webflux:
-    base-path: /api/v1
   data:
     mongodb:
       uri: ${MONGODB_TRANSACTION_URI:mongodb://localhost:27017/db_transactions}
