@@ -1,0 +1,7 @@
+server:
+  port: ${CUSTOMER_SERVER_PORT:8081}
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_CUSTOMER_URI:mongodb://localhost:27017/db_customers}
