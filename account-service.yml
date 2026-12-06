@@ -1,0 +1,11 @@
+server:
+  port: ${ACCOUNT_SERVER_PORT:8082}
+
+spring:
+  data:
+    mongodb:
+      uri: ${MONGODB_ACCOUNT_URI:mongodb://localhost:27017/db_accounts}
+
+services:
+  customer:
+    url: ${CUSTOMER_SERVICE_URL:http://localhost:8081/api/v1/customers}
