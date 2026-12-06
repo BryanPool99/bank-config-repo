@@ -2,6 +2,8 @@ server:
   port: ${CREDIT_SERVER_PORT:8083}
 
 spring:
+  webflux:
+    base-path: /api/v1
   data:
     mongodb:
       uri: ${MONGODB_CREDIT_URI:mongodb://localhost:27017/db_credits}
