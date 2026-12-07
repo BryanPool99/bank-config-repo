@@ -9,6 +9,17 @@ spring:
 
 services:
   account:
-    url: ${ACCOUNT_SERVICE_URL:http://localhost:8082/api/v1/accounts}
+    url: ${ACCOUNT_SERVICE_URL:http://account-service/api/v1/accounts}
   credit:
-    url: ${CREDIT_SERVICE_URL:http://localhost:8083/api/v1/credits}
+    url: ${CREDIT_SERVICE_URL:http://credit-service/api/v1/credits}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
+
+transaction:
+  policy:
+    free-movements-per-month: ${FREE_MOVEMENTS_PER_MONTH:20}
+    commission-per-excess-movement: ${COMMISSION_PER_EXCESS_MOVEMENT:2.00}
+    vip-minimum-average-daily-balance: ${VIP_MINIMUM_AVERAGE_DAILY_BALANCE:500.00}

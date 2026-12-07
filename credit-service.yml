@@ -9,4 +9,9 @@ spring:
 
 services:
   customer:
-    url: ${CUSTOMER_SERVICE_URL:http://localhost:8081/api/v1/customers}
+    url: ${CUSTOMER_SERVICE_URL:http://customer-service/api/v1/customers}
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
