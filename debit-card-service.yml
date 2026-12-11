@@ -5,6 +5,8 @@ eureka:
   client:
     service-url:
       defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
+  instance:
+    prefer-ip-address: true
 
 spring:
   data:
@@ -14,3 +16,18 @@ spring:
     redis:
       host: ${REDIS_HOST:localhost}
       port: ${REDIS_PORT:6379}
+  cache:
+    type: ${CACHE_TYPE:redis}
+  kafka:
+    consumer:
+      group-id: debit-card-service
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+
+bank:
+  kafka:
+    topics:
+      card-purchase: ${KAFKA_TOPIC_CARD_PURCHASE:bank.debit-card.purchase}
+      purchase-result: ${KAFKA_TOPIC_PURCHASE_RESULT:bank.debit-card.purchase-result}
+      overdue-debt: ${KAFKA_TOPIC_OVERDUE_DEBT:bank.credit.overdue-debt}
+      balance-updated: ${KAFKA_TOPIC_BALANCE_UPDATED:bank.account.balance-updated}

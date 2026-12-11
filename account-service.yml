@@ -6,6 +6,11 @@ spring:
     mongodb:
       uri: ${MONGODB_ACCOUNT_URI:mongodb://localhost:27017/db_accounts}
       auto-index-creation: true
+  kafka:
+    consumer:
+      group-id: account-service
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
 
 services:
   customer:
@@ -17,3 +22,15 @@ eureka:
   client:
     service-url:
       defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
+  instance:
+    prefer-ip-address: true
+
+bank:
+  kafka:
+    topics:
+      overdue-debt: ${KAFKA_TOPIC_OVERDUE_DEBT:bank.credit.overdue-debt}
+      card-purchase: ${KAFKA_TOPIC_CARD_PURCHASE:bank.debit-card.purchase}
+      purchase-result: ${KAFKA_TOPIC_PURCHASE_RESULT:bank.debit-card.purchase-result}
+      wallet-funds: ${KAFKA_TOPIC_WALLET_FUNDS:bank.yanki.wallet-funds}
+      wallet-funds-result: ${KAFKA_TOPIC_WALLET_FUNDS_RESULT:bank.yanki.wallet-funds-result}
+      balance-updated: ${KAFKA_TOPIC_BALANCE_UPDATED:bank.account.balance-updated}

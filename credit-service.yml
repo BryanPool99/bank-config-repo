@@ -15,3 +15,13 @@ eureka:
   client:
     service-url:
       defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
+  instance:
+    prefer-ip-address: true
+
+bank:
+  credit:
+    overdue-check-interval-ms: ${OVERDUE_CHECK_INTERVAL_MS:60000}
+    overdue-check-initial-delay-ms: ${OVERDUE_CHECK_INITIAL_DELAY_MS:15000}
+  kafka:
+    topics:
+      overdue-debt: ${KAFKA_TOPIC_OVERDUE_DEBT:bank.credit.overdue-debt}
