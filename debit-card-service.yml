@@ -11,7 +11,7 @@ eureka:
 spring:
   data:
     mongodb:
-      uri: ${MONGODB_DEBIT_CARD_URI:mongodb://localhost:27017/db_debit_card?replicaSet=rs0&directConnection=true}
+      uri: ${MONGODB_DEBIT_CARD_URI:mongodb://localhost:27017/db_debit_card?retryWrites=false&directConnection=true}
       auto-index-creation: true
     redis:
       host: ${REDIS_HOST:localhost}
