@@ -3,7 +3,7 @@ server:
 
 spring:
   mongodb:
-    uri: ${MONGODB_ACCOUNT_URI:mongodb://127.0.0.1:27017/db_accounts?replicaSet=rs0}
+    uri: ${MONGODB_ACCOUNT_URI:mongodb://127.0.0.1:27018/db_accounts?replicaSet=rs0}
     auto-index-creation: true
   kafka:
     consumer:

@@ -10,7 +10,7 @@ eureka:
 
 spring:
   mongodb:
-    uri: ${MONGODB_YANKI_URI:mongodb://127.0.0.1:27017/db_yanki?replicaSet=rs0}
+    uri: ${MONGODB_YANKI_URI:mongodb://127.0.0.1:27018/db_yanki?replicaSet=rs0}
     auto-index-creation: true
   data:
     redis:

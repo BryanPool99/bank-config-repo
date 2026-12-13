@@ -10,5 +10,5 @@ eureka:
 
 spring:
   mongodb:
-    uri: ${MONGODB_CUSTOMER_URI:mongodb://127.0.0.1:27017/db_customers?replicaSet=rs0}
+    uri: ${MONGODB_CUSTOMER_URI:mongodb://127.0.0.1:27018/db_customers?replicaSet=rs0}
     auto-index-creation: true
