@@ -4,7 +4,7 @@ server:
 spring:
   data:
     mongodb:
-      uri: ${MONGODB_CREDIT_URI:mongodb://localhost:27017/db_credits}
+      uri: ${MONGODB_CREDIT_URI:mongodb://127.0.0.1:27018/db_credits}
       auto-index-creation: true
 
 services:
