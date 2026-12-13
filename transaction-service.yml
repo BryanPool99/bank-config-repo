@@ -2,10 +2,9 @@ server:
   port: ${TRANSACTION_SERVER_PORT:8084}
 
 spring:
-  data:
-    mongodb:
-      uri: ${MONGODB_TRANSACTION_URI:mongodb://localhost:27017/db_transactions}
-      auto-index-creation: true
+  mongodb:
+    uri: ${MONGODB_TRANSACTION_URI:mongodb://localhost:27017/db_transactions?replicaSet=rs0}
+    auto-index-creation: true
 
 services:
   account:

@@ -9,7 +9,6 @@ eureka:
     prefer-ip-address: true
 
 spring:
-  data:
-    mongodb:
-      uri: ${MONGODB_CUSTOMER_URI:mongodb://localhost:27017/db_customers}
-      auto-index-creation: true
+  mongodb:
+    uri: ${MONGODB_CUSTOMER_URI:mongodb://localhost:27017/db_customers?replicaSet=rs0}
+    auto-index-creation: true
