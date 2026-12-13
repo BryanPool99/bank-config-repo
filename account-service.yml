@@ -4,7 +4,7 @@ server:
 spring:
   data:
     mongodb:
-      uri: ${MONGODB_ACCOUNT_URI:mongodb://localhost:27017/db_accounts}
+      uri: ${MONGODB_ACCOUNT_URI:mongodb://127.0.0.1:27018/db_accounts}
       auto-index-creation: true
 
 services:
