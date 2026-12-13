@@ -2,10 +2,9 @@ server:
   port: ${ACCOUNT_SERVER_PORT:8082}
 
 spring:
-  data:
-    mongodb:
-      uri: ${MONGODB_ACCOUNT_URI:mongodb://localhost:27017/db_accounts}
-      auto-index-creation: true
+  mongodb:
+    uri: ${MONGODB_ACCOUNT_URI:mongodb://localhost:27017/db_accounts?replicaSet=rs0}
+    auto-index-creation: true
   kafka:
     consumer:
       group-id: account-service
