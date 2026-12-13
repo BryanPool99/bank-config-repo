@@ -3,11 +3,11 @@ server:
 
 spring:
   mongodb:
-    uri: ${MONGODB_AUTH_URI:mongodb://localhost:27017/db_auth?replicaSet=rs0}
+    uri: ${MONGODB_AUTH_URI:mongodb://127.0.0.1:27017/db_auth?replicaSet=rs0}
     auto-index-creation: true
   data:
     redis:
-      host: ${REDIS_HOST:localhost}
+      host: ${REDIS_HOST:127.0.0.1}
       port: ${REDIS_PORT:6379}
   cache:
     type: ${CACHE_TYPE:redis}
@@ -15,7 +15,7 @@ spring:
 eureka:
   client:
     service-url:
-      defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
+      defaultZone: ${EUREKA_SERVER_URL:http://127.0.0.1:8761/eureka/}
   instance:
     prefer-ip-address: true
 
