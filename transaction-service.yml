@@ -3,7 +3,7 @@ server:
 
 spring:
   mongodb:
-    uri: ${MONGODB_TRANSACTION_URI:mongodb://localhost:27017/db_transactions?replicaSet=rs0}
+    uri: ${MONGODB_TRANSACTION_URI:mongodb://127.0.0.1:27017/db_transactions?replicaSet=rs0}
     auto-index-creation: true
 
 services:
@@ -15,7 +15,7 @@ services:
 eureka:
   client:
     service-url:
-      defaultZone: ${EUREKA_SERVER_URL:http://localhost:8761/eureka/}
+      defaultZone: ${EUREKA_SERVER_URL:http://127.0.0.1:8761/eureka/}
   instance:
     prefer-ip-address: true
 
